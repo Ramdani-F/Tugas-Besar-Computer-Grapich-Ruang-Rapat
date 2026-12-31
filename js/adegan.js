@@ -108,7 +108,7 @@ const slide = tekstur(640, 360, (g,w,h)=>{
 mesh(new THREE.PlaneGeometry(3,1.6875), new THREE.MeshBasicMaterial({map:slide}), 0,0,0.05, papan);
 
 // Bingkai foto anggota (ganti nama di sini)
-const namaAnggota = ['Anggota 1', 'Anggota 2', 'Anggota 3'];
+const namaAnggota = ['Fajar Junawar', 'Fachri Ramdani F', 'Arvianita'];
 const matFoto = namaAnggota.map((nama, i) => {
   const x = 1 + i*1.4;
   const bingkai = buatBenda('Foto ' + nama, x, 2.3, -4.4);
