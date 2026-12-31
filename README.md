@@ -11,6 +11,6 @@ Buka index.html (perlu internet). Foto otomatis tampil jika halaman dijalankan l
 - js/tampilan.js: kamera, shading, foto
 
 ## Anggota
-1. (nama, NPM, bagian)
-2. (nama, NPM, bagian)
-3. (nama, NPM, bagian)
+1. (Fachri Ramdani F, 5520125047, Menambahkan Halaman Utama, dan Menambahkan Transformasi benda)
+2. (Fajar Junawar, 5520125039, Menambahkan Cahaya dan Kamera)
+3. (Arvianita Juliani, 5520125037, Menambahkan Objek 3D dan Foto)
